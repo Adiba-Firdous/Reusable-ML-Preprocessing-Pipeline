@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.pytest_cache/\n.venv/\nvenv/\n.env\nbuild/\ndist/\n*.egg-info/\n.ipynb_checkpoints/\n.DS_Store\n
